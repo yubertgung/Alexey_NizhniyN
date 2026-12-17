@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Вывод из запоя на дому в Нижнем Новгороде — Наркологический центр</title>
-<meta name="claude:search" content="Лендинг наркологической службы: вывод из запоя на дому в Нижнем Новгороде. Анонимно, круглосуточно, выезд врача за 30 минут. Строгий медицинский стиль в белом, синем и зелёном, блоки преимуществ, этапов работы, цен и кнопки связи.">
-<meta name="description" content="Вывод из запоя на дому в Нижнем Новгороде. Анонимно, круглосуточно, выезд врача за 30 минут.">
+<title>Вывод из запоя на дому в Володарске — анонимно, 24/7 | Наркологический центр</title>
+<meta name="claude:search" content="Лендинг наркологической службы: вывод из запоя на дому в Володарске. Анонимно, круглосуточно, выезд врача от 30 минут. Строгий медицинский стиль в белом, синем и зелёном, блоки преимуществ, этапов работы, цен и кнопки связи.">
+<meta name="description" content="Профессиональный вывод из запоя на дому в Володарске. Анонимно, круглосуточно, выезд врача от 30 минут. Стаж 10+ лет. Гарантия. Звоните!">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -66,7 +66,11 @@ header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px s
 .hero p{font-size:clamp(18px,2.2vw,21px);margin:20px 0 32px;color:var(--text);max-width:34em}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 .ph{background:var(--ph);border:2px dashed var(--line);border-radius:12px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:15px;padding:16px}
-.hero .ph{aspect-ratio:4/5;border-color:var(--green)}
+.hero .ph{aspect-ratio:1/1;border-color:var(--green);position:relative;overflow:hidden}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;filter:brightness(.94)}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,43,77,.5),rgba(10,43,77,0) 55%);opacity:0;pointer-events:none}
+.hero .ph.has-photo{border-color:transparent;border-style:solid}
+.hero .ph.has-photo::after{opacity:1}
 
 .why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .why div{border-top:4px solid var(--green);background:var(--soft);padding:24px 22px 26px;border-radius:0 0 10px 10px}
@@ -82,8 +86,18 @@ header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px s
 .steps h3{font-size:19px;margin-bottom:6px}
 .steps p{margin:0;color:var(--muted);font-size:16px}
 
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.team .ph{aspect-ratio:1/1}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trust div{border:1px solid var(--line);border-radius:12px;padding:26px 22px;background:var(--bg)}
+.ico{width:52px;height:52px;border-radius:12px;background:var(--soft);color:var(--green);display:grid;place-items:center;margin-bottom:18px;border:1px solid var(--line)}
+.ico svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.trust h3{font-size:19px;margin-bottom:8px}
+.trust p{margin:0;color:var(--muted);font-size:16px}
+.alt{background:var(--soft);border-block:1px solid var(--line)}
+.spec{list-style:none;margin:0;padding:0;max-width:760px;display:grid;gap:12px}
+.spec li{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:8px;padding:18px 22px}
+.spec b{display:block;color:var(--blue);font-size:19px;font-weight:600;margin-bottom:2px}
+.spec span{color:var(--muted);font-size:16px}
+
 
 .prices{max-width:760px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:20px 24px;border-bottom:1px solid var(--line)}
@@ -105,6 +119,8 @@ header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px s
 
 footer{padding:32px 0 96px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
 footer p{margin:0 0 6px;max-width:80ch}
+footer a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+footer a:hover{color:var(--green)}
 
 .mobile-call{display:none}
 
@@ -112,7 +128,7 @@ footer p{margin:0 0 6px;max-width:80ch}
   section{padding:52px 0}
   .hero-grid{grid-template-columns:1fr;gap:32px}
   .hero .ph{aspect-ratio:16/10}
-  .why,.steps ol,.links{grid-template-columns:1fr 1fr}
+  .why,.steps ol,.links,.trust{grid-template-columns:1fr 1fr}
   .steps li::after{display:none}
 }
 @media (max-width:640px){
@@ -123,14 +139,35 @@ footer p{margin:0 0 6px;max-width:80ch}
   .brand{font-size:16px}
   .hero{padding:40px 0 48px}
   .hero-actions .btn{width:100%}
-  .why,.steps ol,.links,.team{grid-template-columns:1fr}
-  .team .ph{aspect-ratio:16/10}
+  .why,.steps ol,.links,.trust{grid-template-columns:1fr}
   .row{padding:16px}
   .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line);gap:10px}
   .mobile-call .btn{flex:1}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<meta property="og:title" content="Вывод из запоя на дому в Володарске">
+<meta property="og:description" content="Анонимно. Круглосуточно. Выезд врача от 30 минут.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nd-help.ru/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "Наркологический центр",
+  "description": "Вывод из запоя на дому в Володарске. Анонимно, круглосуточно.",
+  "telephone": "+79127218408",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Володарск",
+    "addressRegion": "Нижегородская область",
+    "addressCountry": "RU"
+  },
+  "areaServed": "Володарск",
+  "openingHours": "Mo-Su 00:00-24:00",
+  "priceRange": "от 3500 ₽"
+}
+</script>
 </head>
 <body>
 
@@ -138,11 +175,11 @@ footer p{margin:0 0 6px;max-width:80ch}
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Наркологический центр — на главную">
       <span class="cross"><i></i></span>
-      <span>Наркологический центр<small>Нижний Новгород</small></span>
+      <span>Наркологический центр<small>Володарск</small></span>
     </a>
     <div class="head-right">
-      <a class="phone" href="tel:+78310000000"><small>Круглосуточно</small>+7 (831) 000-00-00</a>
-      <a class="btn btn-green" href="tel:+78310000000">Вызвать врача</a>
+      <a class="phone" href="tel:+79127218408"><small>Круглосуточно</small>+7 (912) 721-84-08</a>
+      <a class="btn btn-green" href="tel:+79127218408">Вызвать врача</a>
     </div>
   </div>
 </header>
@@ -151,24 +188,24 @@ footer p{margin:0 0 6px;max-width:80ch}
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <h1>Вывод из запоя на дому в Нижнем Новгороде</h1>
-        <p>Анонимно. Круглосуточно. Выезд врача за 30 минут. Стаж 10+ лет.</p>
+        <h1>Вывод из запоя на дому в Володарске</h1>
+        <p>Анонимно. Круглосуточно. Выезд врача от 30 минут. Стаж 10+ лет.</p>
         <div class="hero-actions">
-          <a class="btn btn-green" href="#contact">Заказать звонок</a>
+          <a class="btn btn-green" href="tel:+79127218408">Вызвать врача</a>
           <a class="btn btn-line" href="#prices">Стоимость услуг</a>
         </div>
       </div>
-      <div class="ph" role="img" aria-label="Место для фото">здесь будет фото</div>
+      <div class="ph" role="img" aria-label="Врач ставит капельницу на дому">здесь будет фото<img src="img/hero.jpg" alt="Вывод из запоя на дому в Володарске — капельница" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()"></div>
     </div>
   </div>
 
   <section id="why">
     <div class="wrap">
-      <h2>Почему выбирают нас</h2>
+      <h2>Почему вызывают нарколога на дом</h2>
       <p class="lead">Работаем так, чтобы вам и вашим близким было спокойно в самый трудный момент.</p>
       <div class="why">
         <div><h3>Анонимность</h3><p>Не ставим на учёт и не передаём сведения третьим лицам. Приезжаем без маркировки на автомобиле.</p></div>
-        <div><h3>Выезд 24/7</h3><p>Принимаем вызовы в любое время суток, включая выходные и праздники. Врач на месте за 30 минут.</p></div>
+        <div><h3>Выезд 24/7</h3><p>Принимаем вызовы в любое время суток, включая выходные и праздники. Врач приезжает от 30 минут.</p></div>
         <div><h3>Врачи с опытом</h3><p>Наркологи и реаниматологи со стажем более 10 лет. Подбираем лечение под состояние конкретного человека.</p></div>
         <div><h3>Гарантия</h3><p>Фиксируем стоимость до начала лечения. Если состояние ухудшается, врач остаётся и корректирует помощь.</p></div>
       </div>
@@ -177,40 +214,74 @@ footer p{margin:0 0 6px;max-width:80ch}
 
   <section class="steps" id="how">
     <div class="wrap">
-      <h2>Как мы работаем</h2>
+      <h2>Капельница от запоя — как проходит</h2>
       <p class="lead">Четыре шага от звонка до облегчения состояния.</p>
       <ol>
         <li><h3>Звонок</h3><p>Позвоните или оставьте номер. Диспетчер ответит сразу и уточнит адрес.</p></li>
         <li><h3>Консультация</h3><p>Врач по телефону расспросит о состоянии и скажет, что делать до приезда.</p></li>
-        <li><h3>Выезд</h3><p>Бригада приезжает в течение 30 минут, проводит осмотр и измеряет показатели.</p></li>
+        <li><h3>Выезд</h3><p>Бригада приезжает от 30 минут после вызова, проводит осмотр и измеряет показатели.</p></li>
         <li><h3>Помощь</h3><p>Капельница, снятие интоксикации и рекомендации на ближайшие дни.</p></li>
       </ol>
     </div>
   </section>
 
-  <section id="team">
+  <section id="trust">
     <div class="wrap">
-      <h2>Наши врачи</h2>
-      <p class="lead">Лечение проводят только практикующие специалисты с профильным образованием.</p>
-      <div class="team">
-        <div class="ph" role="img" aria-label="Место для фото">здесь будет фото</div>
-        <div class="ph" role="img" aria-label="Место для фото">здесь будет фото</div>
-        <div class="ph" role="img" aria-label="Место для фото">здесь будет фото</div>
+      <h2>Почему нам доверяют</h2>
+      <p class="lead">Четыре обещания, которые мы выполняем в каждом выезде.</p>
+      <div class="trust">
+        <div>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+          <h3>Анонимность</h3><p>Не передаём данные третьим лицам.</p>
+        </div>
+        <div>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg></span>
+          <h3>Опыт</h3><p>Врачи-наркологи со стажем от 5 до 15 лет.</p>
+        </div>
+        <div>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <h3>Скорость</h3><p>Выезд на дом от 30 минут.</p>
+        </div>
+        <div>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3>Гарантия</h3><p>Помощь до результата.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="prices" style="background:var(--soft);border-block:1px solid var(--line)">
+  <section class="alt" id="team">
+    <div class="wrap">
+      <h2>Наши специалисты</h2>
+      <p class="lead">Помощь оказывает команда, в которой у каждого своя задача.</p>
+      <ul class="spec">
+        <li><b>Врач-нарколог</b><span>Стаж 10+ лет, выезд 24/7, анонимно.</span></li>
+        <li><b>Фельдшер</b><span>Стаж 5+ лет, капельницы, уколы.</span></li>
+        <li><b>Психолог</b><span>Поддержка после вывода из запоя.</span></li>
+      </ul>
+      <p class="note">Имена и фото не указываем по соображениям конфиденциальности. Все специалисты имеют медицинское образование и опыт работы в наркологии.</p>
+    </div>
+  </section>
+
+  <section id="prices">
     <div class="wrap">
       <h2>Стоимость услуг</h2>
       <p class="lead">Цена называется до начала лечения и не меняется после приезда врача.</p>
       <div class="prices">
-        <div class="row"><span>Консультация</span><b>X ₽</b></div>
-        <div class="row"><span>Выезд врача по городу</span><b>X ₽</b></div>
-        <div class="row"><span>Вывод из запоя на дому</span><b>X ₽</b></div>
-        <div class="row"><span>Повторный осмотр</span><b>X ₽</b></div>
+        <div class="row"><span>Вывод из запоя на дому</span><b>от 3500 ₽</b></div>
+        <div class="row"><span>Капельница от запоя</span><b>от 2500 ₽</b></div>
+        <div class="row"><span>Тяжёлая форма</span><b>от 6000 ₽</b></div>
+        <div class="row"><span>Консультация и выезд врача</span><b class="free">бесплатно</b></div>
       </div>
       <p class="note">Точная стоимость зависит от состояния пациента и объёма помощи. Назовём её по телефону.</p>
+    </div>
+  </section>
+
+  <section class="alt" id="night">
+    <div class="wrap">
+      <h2>Срочный вывод из запоя ночью</h2>
+      <p class="lead">Запой не выбирает время. Принимаем вызовы круглосуточно: ночью, в выходные и праздники. Позвоните, и диспетчер сразу соединит вас с врачом.</p>
+      <a class="btn btn-green" href="tel:+79127218408">Вызвать врача</a>
     </div>
   </section>
 
@@ -219,8 +290,8 @@ footer p{margin:0 0 6px;max-width:80ch}
       <h2>Свяжитесь с нами</h2>
       <p class="lead">Выберите удобный способ. Телефон работает круглосуточно.</p>
       <div class="links">
-        <a href="tel:+78310000000"><b>Телефон</b><span>+7 (831) 000-00-00</span></a>
-        <a href="https://wa.me/78310000000" target="_blank" rel="noopener"><b>WhatsApp</b><span>Написать в чат</span></a>
+        <a href="tel:+79127218408"><b>Телефон</b><span>+7 (912) 721-84-08</span></a>
+        <a href="https://wa.me/79127218408" target="_blank" rel="noopener"><b>WhatsApp</b><span>Написать в чат</span></a>
         <a href="https://t.me/username" target="_blank" rel="noopener"><b>Telegram</b><span>Написать в чат</span></a>
         <a href="mailto:info@example.ru"><b>Почта</b><span>info@example.ru</span></a>
       </div>
@@ -230,13 +301,13 @@ footer p{margin:0 0 6px;max-width:80ch}
 
 <footer>
   <div class="wrap">
-    <p>© Наркологический центр, Нижний Новгород. Лицензия на медицинскую деятельность № ______ от __.__.____.</p>
+    <p>© Наркологический центр, Володарск. <a href="img/license.jpg" target="_blank" rel="noopener">Лицензия на медицинскую деятельность</a></p>
     <p>Имеются противопоказания. Необходима консультация специалиста.</p>
   </div>
 </footer>
 
 <div class="mobile-call">
-  <a class="btn btn-green" href="tel:+78310000000">Вызвать врача</a>
+  <a class="btn btn-green" href="tel:+79127218408">Вызвать врача</a>
   <a class="btn btn-line" href="#contact">Заказать звонок</a>
 </div>
 
