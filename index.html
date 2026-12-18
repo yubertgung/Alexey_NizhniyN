@@ -50,6 +50,8 @@ section{padding:72px 0}
 .btn-green:hover{background:var(--green-d)}
 .btn-line{border-color:var(--blue);color:var(--blue);background:transparent}
 .btn-line:hover{background:var(--blue);color:var(--on-blue)}
+.btn-blue{background:var(--blue);color:var(--on-blue)}
+.btn-blue:hover{background:var(--blue-d);color:#fff}
 
 header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
@@ -136,14 +138,23 @@ footer a:hover{color:var(--green)}
   body{font-size:16px}
   .wrap{padding:0 16px}
   .head-right .btn{display:none}
-  .phone{font-size:20px}
-  .brand{font-size:16px}
+  .bar{gap:10px;min-height:64px}
+  .brand{font-size:15px;min-width:0;gap:8px}
+  .brand small{font-size:12px}
+  .cross{width:32px;height:32px}
+  .head-right{flex:none;gap:0}
+  .phone{font-size:17px;letter-spacing:0}
+  .phone small{font-size:11px}
   .hero{padding:40px 0 48px}
   .hero-actions .btn{width:100%}
   .why,.steps ol,.links,.trust{grid-template-columns:1fr}
   .row{padding:16px}
   .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line);gap:10px}
-  .mobile-call .btn{flex:1}
+  .mobile-call .btn{flex:1;min-width:0;padding:0 10px;font-size:15px;text-align:center;line-height:1.2}
+}
+@media (max-width:360px){
+  .brand>span:last-child{max-width:110px}
+  .phone{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -309,7 +320,7 @@ footer a:hover{color:var(--green)}
 
 <div class="mobile-call">
   <a class="btn btn-green" href="tel:+79127218408">Вызвать врача</a>
-  <a class="btn btn-line" href="#contact">Заказать звонок</a>
+  <a class="btn btn-blue" href="#contact">Заказать капельницу</a>
 </div>
 
 </body>
